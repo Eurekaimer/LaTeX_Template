@@ -1,0 +1,9 @@
+\babel@toc {english}{}\relax 
+\beamer@sectionintoc {1}{Introduction}{3}{0}{1}
+\beamer@sectionintoc {2}{General Formulation}{5}{0}{2}
+\beamer@sectionintoc {3}{Link-Specific Weighting(LSW) Method}{11}{0}{3}
+\beamer@sectionintoc {4}{CIs and Statistical Tests}{22}{0}{4}
+\beamer@sectionintoc {5}{Simultaneous Inference}{25}{0}{5}
+\beamer@sectionintoc {6}{Theoretical Properties}{28}{0}{6}
+\beamer@sectionintoc {7}{Simulations}{36}{0}{7}
+\beamer@sectionintoc {8}{Summary}{40}{0}{8}

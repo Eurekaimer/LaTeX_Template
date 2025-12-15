@@ -1,0 +1,174 @@
+\documentclass[12pt, a4paper, oneside]{ctexart}
+\usepackage{amsmath, amsthm, amssymb, bm, color, framed, graphicx, hyperref, mathrsfs, xcolor, lipsum, etoolbox}
+\usepackage{tcolorbox}
+\usepackage[dvipsnames, svgnames]{xcolor} % 合并xcolor加载，避免冲突
+\tcbuselibrary{breakable}
+
+% 修改页边距
+\usepackage{geometry}
+\geometry{left=2cm, right=2cm, top=1.5cm, bottom=1.5cm}
+
+% 超链接设置
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=red,
+    hypertex=true,
+    anchorcolor=blue,
+    citecolor=blue,
+}
+
+% 智能引用配置（必须在hyperref之后）
+\usepackage[noabbrev]{cleveref}
+
+% ===== 修改：使用共享计数器 =====
+\newcounter{sharedcounter}
+\numberwithin{sharedcounter}{section} % 按章节编号
+
+% 配置cleveref引用名称
+\crefname{sharedcounter}{Theorem}{Theorems} % 默认使用Theorem，后续环境会覆盖
+
+% ===== 重新定义环境，使用共享计数器 =====
+% 定理环境
+\NewTColorBox{theorem}{ o }{  
+    before title={\refstepcounter{sharedcounter}},
+    title={%
+        \textbf{Theorem \thesharedcounter}%
+        \IfValueT{#1}{(#1)}%
+    },
+    colback = OrangeRed!5!white,
+    colframe = OrangeRed!65!black,
+    breakable,
+    fonttitle = \bfseries,
+    before upper = {\ifhmode\unskip\fi},
+    % 配置cleveref识别此环境为sharedcounter类型
+    code={\crefalias{theorem}{sharedcounter}}
+}
+
+% 定义环境
+\NewTColorBox{definition}{ o }{  
+    before title={\refstepcounter{sharedcounter}},
+    title={%
+        \textbf{Definition \thesharedcounter}%
+        \IfValueT{#1}{(#1)}%
+    },
+    colback = blue!5!white,
+    colframe = blue!45!black,
+    breakable,
+    fonttitle = \bfseries,
+    before upper = {\ifhmode\unskip\fi},
+    code={\crefalias{definition}{sharedcounter}}
+}
+
+% 推论环境
+\NewTColorBox{corollary}{ o }{  
+    before title={\refstepcounter{sharedcounter}},
+    title={%
+        \textbf{Corollary \thesharedcounter}%
+        \IfValueT{#1}{(#1)}%
+    },
+    colback = brown!15!white,
+    colframe = brown!45!black,
+    breakable,
+    fonttitle = \bfseries,
+    before upper = {\ifhmode\unskip\fi},
+    code={\crefalias{corollary}{sharedcounter}}
+}
+
+% 引理环境
+\NewTColorBox{lemma}{ o }{  
+    before title={\refstepcounter{sharedcounter}},
+    title={%
+        \textbf{Lemma \thesharedcounter}%
+        \IfValueT{#1}{(#1)}%
+    },
+    colback = PaleGoldenrod!5!white,
+    colframe = PaleGoldenrod!75!black,
+    breakable,
+    fonttitle = \bfseries,
+    before upper = {\ifhmode\unskip\fi},
+    code={\crefalias{lemma}{sharedcounter}}
+}
+
+% 示例环境
+\NewTColorBox{example}{ o }{  
+    before title={\refstepcounter{sharedcounter}},
+    title={%
+        \textbf{Example \thesharedcounter}%
+        \IfValueT{#1}{(#1)}%
+    },
+    colback = orange!5!white,
+    colframe = orange!65!black,
+    breakable,
+    fonttitle = \bfseries,
+    before upper = {\ifhmode\unskip\fi},
+    code={\crefalias{example}{sharedcounter}}
+}
+
+% 命题环境
+\NewTColorBox{proposition}{ o }{  
+    before title={\refstepcounter{sharedcounter}},
+    title={%
+        \textbf{Proposition \thesharedcounter}%
+        \IfValueT{#1}{(#1)}%
+    },
+    colback = teal!5!white,
+    colframe = teal!75!black,
+    breakable,
+    fonttitle = \bfseries,
+    before upper = {\ifhmode\unskip\fi},
+    code={\crefalias{proposition}{sharedcounter}}
+}
+
+
+
+% 练习环境
+\newenvironment{exercise}[1]{%
+    \begin{shaded}\par\noindent\textbf{Exercise #1. }%
+}{%
+    \end{shaded}\par
+}
+
+% 问题环境
+\newenvironment{question}[1]{%
+    \begin{shaded}\par\noindent\textbf{Question #1. }%
+}{%
+    \end{shaded}\par
+}
+
+% 解答环境
+\newenvironment{solution}{\par\noindent\textbf{Sol. }}{\par}
+
+% 注记环境
+\newenvironment{remark}{\par\noindent\textbf{Remark. }}{\par}
+
+% 证明名称修改
+\renewcommand{\proofname}{\textbf{Pf}}
+
+\begin{document}
+
+
+
+\definecolor{shadecolor}{RGB}{255,255,204}
+\definecolor{rulecolor}{RGB}{112, 30, 94}
+
+{\centering
+
+{\Large{\textbf{Note.}}}
+
+}
+
+\vspace{1cm}
+
+
+\begin{question}{1}
+\textbf{{}} 
+
+\end{question}
+
+
+
+
+
+
+\end{document}

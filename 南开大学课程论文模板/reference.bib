@@ -1,0 +1,208 @@
+
+@article{kim_universal_2023,
+	title = {{UNIVERSAL} {FEW}-{SHOT} {LEARNING} {OF} {DENSE} {PREDIC}- {TION} {TASKS} {WITH} {VISUAL} {TOKEN} {MATCHING}},
+	abstract = {Dense prediction tasks are a fundamental class of problems in computer vision. As supervised methods suffer from high pixel-wise labeling cost, a few-shot learning solution that can learn any dense task from a few labeled images is desired. Yet, current few-shot learning methods target a restricted set of tasks such as semantic segmentation, presumably due to challenges in designing a general and unified model that is able to flexibly and efficiently adapt to arbitrary tasks of unseen semantics. We propose Visual Token Matching (VTM), a universal few-shot learner for arbitrary dense prediction tasks. It employs non-parametric matching on patchlevel embedded tokens of images and labels that encapsulates all tasks. Also, VTM flexibly adapts to any task with a tiny amount of task-specific parameters that modulate the matching algorithm. We implement VTM as a powerful hierarchical encoder-decoder architecture involving ViT backbones where token matching is performed at multiple feature hierarchies. We experiment VTM on a challenging variant of Taskonomy dataset and observe that it robustly few-shot learns various unseen dense prediction tasks. Surprisingly, it is competitive with fully supervised baselines using only 10 labeled examples of novel tasks (0.004\% of full supervision) and sometimes outperforms using 0.1\% of full supervision. Codes are available at https://github.com/GitGyun/visual\_token\_matching.},
+	language = {en},
+	author = {Kim, Donggyun and Kim, Jinwoo and Cho, Seongwoong and Luo, Chong and Hong, Seunghoon},
+	year = {2023},
+	file = {PDF:C\:\\Users\\lenovo\\Zotero\\storage\\2492FDJH\\Kim 等 - 2023 - UNIVERSAL FEW-SHOT LEARNING OF DENSE PREDIC- TION TASKS WITH VISUAL TOKEN MATCHING.pdf:application/pdf},
+}
+
+@article{wang_generalizing_2021,
+	title = {Generalizing from a {Few} {Examples}: {A} {Survey} on {Few}-shot {Learning}},
+	volume = {53},
+	issn = {0360-0300, 1557-7341},
+	shorttitle = {Generalizing from a {Few} {Examples}},
+	url = {https://dl.acm.org/doi/10.1145/3386252},
+	doi = {10.1145/3386252},
+	abstract = {Machine learning has been highly successful in data-intensive applications but is often hampered when the data set is small. Recently, Few-shot Learning (FSL) is proposed to tackle this problem. Using prior knowledge, FSL can rapidly generalize to new tasks containing only a few samples with supervised information. In this article, we conduct a thorough survey to fully understand FSL. Starting from a formal definition of FSL, we distinguish FSL from several relevant machine learning problems. We then point out that the core issue in FSL is that the empirical risk minimizer is unreliable. Based on how prior knowledge can be used to handle this core issue, we categorize FSL methods from three perspectives: (i) data, which uses prior knowledge to augment the supervised experience; (ii) model, which uses prior knowledge to reduce the size of the hypothesis space; and (iii) algorithm, which uses prior knowledge to alter the search for the best hypothesis in the given hypothesis space. With this taxonomy, we review and discuss the pros and cons of each category. Promising directions, in the aspects of the FSL problem setups, techniques, applications, and theories, are also proposed to provide insights for future research.
+              1},
+	language = {en},
+	number = {3},
+	urldate = {2025-06-08},
+	journal = {ACM Computing Surveys},
+	author = {Wang, Yaqing and Yao, Quanming and Kwok, James T. and Ni, Lionel M.},
+	month = may,
+	year = {2021},
+	pages = {1--34},
+	file = {PDF:C\:\\Users\\lenovo\\Zotero\\storage\\YTGLLEVM\\Wang 等 - 2021 - Generalizing from a Few Examples A Survey on Few-shot Learning.pdf:application/pdf},
+}
+
+@article{hospedales_meta-learning_2021,
+	title = {Meta-{Learning} in {Neural} {Networks}: {A} {Survey}},
+	copyright = {https://creativecommons.org/licenses/by/4.0/legalcode},
+	issn = {0162-8828, 2160-9292, 1939-3539},
+	shorttitle = {Meta-{Learning} in {Neural} {Networks}},
+	url = {https://ieeexplore.ieee.org/document/9428530/},
+	doi = {10.1109/TPAMI.2021.3079209},
+	abstract = {The ﬁeld of meta-learning, or learning-to-learn, has seen a dramatic rise in interest in recent years. Contrary to conventional approaches to AI where tasks are solved from scratch using a ﬁxed learning algorithm, meta-learning aims to improve the learning algorithm itself, given the experience of multiple learning episodes. This paradigm provides an opportunity to tackle many conventional challenges of deep learning, including data and computation bottlenecks, as well as generalization. This survey describes the contemporary meta-learning landscape. We ﬁrst discuss deﬁnitions of meta-learning and position it with respect to related ﬁelds, such as transfer learning and hyperparameter optimization. We then propose a new taxonomy that provides a more comprehensive breakdown of the space of meta-learning methods today. We survey promising applications and successes of meta-learning such as few-shot learning and reinforcement learning. Finally, we discuss outstanding challenges and promising areas for future research.},
+	language = {en},
+	urldate = {2025-06-08},
+	journal = {IEEE Transactions on Pattern Analysis and Machine Intelligence},
+	author = {Hospedales, Timothy M and Antoniou, Antreas and Micaelli, Paul and Storkey, Amos J.},
+	year = {2021},
+	pages = {1--1},
+	file = {PDF:C\:\\Users\\lenovo\\Zotero\\storage\\EDDDLKC7\\Hospedales 等 - 2021 - Meta-Learning in Neural Networks A Survey.pdf:application/pdf},
+}
+
+@article{song_comprehensive_2023,
+	title = {A {Comprehensive} {Survey} of {Few}-shot {Learning}: {Evolution}, {Applications}, {Challenges}, and {Opportunities}},
+	volume = {55},
+	issn = {0360-0300, 1557-7341},
+	shorttitle = {A {Comprehensive} {Survey} of {Few}-shot {Learning}},
+	url = {https://dl.acm.org/doi/10.1145/3582688},
+	doi = {10.1145/3582688},
+	abstract = {Few-shot learning (FSL) has emerged as an effective learning method and shows great potential. Despite the recent creative works in tackling FSL tasks, learning valid information rapidly from just a few or even zero samples remains a serious challenge. In this context, we extensively investigated 200+ FSL papers published in top journals and conferences in the past three years, aiming to present a timely and comprehensive overview of the most recent advances in FSL with a fresh perspective and to provide an impartial comparison of the strengths and weaknesses of existing work. To avoid conceptual confusion, we first elaborate and contrast a set of relevant concepts including few-shot learning, transfer learning, and meta-learning. Then, we inventively extract prior knowledge related to few-shot learning in the form of a pyramid, which summarizes and classifies previous work in detail from the perspective of challenges. Furthermore, to enrich this survey, we present in-depth analysis and insightful discussions of recent advances in each subsection. What is more, taking computer vision as an example, we highlight the important application of FSL, covering various research hotspots. Finally, we conclude the survey with unique insights into technology trends and potential future research opportunities to guide FSL follow-up research.},
+	language = {en},
+	number = {13s},
+	urldate = {2025-06-08},
+	journal = {ACM Computing Surveys},
+	author = {Song, Yisheng and Wang, Ting and Cai, Puyu and Mondal, Subrota K. and Sahoo, Jyoti Prakash},
+	month = dec,
+	year = {2023},
+	pages = {1--40},
+	file = {PDF:C\:\\Users\\lenovo\\Zotero\\storage\\2ALL4RR4\\Song 等 - 2023 - A Comprehensive Survey of Few-shot Learning Evolution, Applications, Challenges, and Opportunities.pdf:application/pdf},
+}
+
+@misc{antoniou_how_2019,
+	title = {How to train your {MAML}},
+	url = {http://arxiv.org/abs/1810.09502},
+	doi = {10.48550/arXiv.1810.09502},
+	abstract = {The ﬁeld of few-shot learning has recently seen substantial advancements. Most of these advancements came from casting few-shot learning as a meta-learning problem. Model Agnostic Meta Learning or MAML is currently one of the best approaches for few-shot learning via meta-learning. MAML is simple, elegant and very powerful, however, it has a variety of issues, such as being very sensitive to neural network architectures, often leading to instability during training, requiring arduous hyperparameter searches to stabilize training and achieve high generalization and being very computationally expensive at both training and inference times. In this paper, we propose various modiﬁcations to MAML that not only stabilize the system, but also substantially improve the generalization performance, convergence speed and computational overhead of MAML, which we call MAML++.},
+	language = {en},
+	urldate = {2025-06-08},
+	publisher = {arXiv},
+	author = {Antoniou, Antreas and Edwards, Harrison and Storkey, Amos},
+	month = mar,
+	year = {2019},
+	note = {arXiv:1810.09502 [cs]},
+	keywords = {Computer Science - Machine Learning, Statistics - Machine Learning},
+	file = {PDF:C\:\\Users\\lenovo\\Zotero\\storage\\R7WHMPI7\\Antoniou 等 - 2019 - How to train your MAML.pdf:application/pdf},
+}
+
+@article{finn_model-agnostic_nodate,
+	title = {Model-{Agnostic} {Meta}-{Learning} for {Fast} {Adaptation} of {Deep} {Networks}},
+	abstract = {We propose an algorithm for meta-learning that is model-agnostic, in the sense that it is compatible with any model trained with gradient descent and applicable to a variety of different learning problems, including classiﬁcation, regression, and reinforcement learning. The goal of meta-learning is to train a model on a variety of learning tasks, such that it can solve new learning tasks using only a small number of training samples. In our approach, the parameters of the model are explicitly trained such that a small number of gradient steps with a small amount of training data from a new task will produce good generalization performance on that task. In effect, our method trains the model to be easy to ﬁne-tune. We demonstrate that this approach leads to state-of-the-art performance on two fewshot image classiﬁcation benchmarks, produces good results on few-shot regression, and accelerates ﬁne-tuning for policy gradient reinforcement learning with neural network policies.},
+	language = {en},
+	author = {Finn, Chelsea and Abbeel, Pieter and Levine, Sergey},
+	file = {PDF:C\:\\Users\\lenovo\\Zotero\\storage\\6Y7R6ADW\\Finn 等 - Model-Agnostic Meta-Learning for Fast Adaptation of Deep Networks.pdf:application/pdf},
+}
+
+@misc{raghu_rapid_2020,
+	title = {Rapid {Learning} or {Feature} {Reuse}? {Towards} {Understanding} the {Effectiveness} of {MAML}},
+	shorttitle = {Rapid {Learning} or {Feature} {Reuse}?},
+	url = {http://arxiv.org/abs/1909.09157},
+	doi = {10.48550/arXiv.1909.09157},
+	abstract = {An important research direction in machine learning has centered around developing meta-learning algorithms to tackle few-shot learning. An especially successful algorithm has been Model Agnostic Meta-Learning (MAML), a method that consists of two optimization loops, with the outer loop ﬁnding a meta-initialization, from which the inner loop can efﬁciently learn new tasks. Despite MAML’s popularity, a fundamental open question remains – is the effectiveness of MAML due to the meta-initialization being primed for rapid learning (large, efﬁcient changes in the representations) or due to feature reuse, with the meta-initialization already containing high quality features? We investigate this question, via ablation studies and analysis of the latent representations, ﬁnding that feature reuse is the dominant factor. This leads to the ANIL (Almost No Inner Loop) algorithm, a simpliﬁcation of MAML where we remove the inner loop for all but the (task-speciﬁc) head of the underlying neural network. ANIL matches MAML’s performance on benchmark few-shot image classiﬁcation and RL and offers computational improvements over MAML. We further study the precise contributions of the head and body of the network, showing that performance on the test tasks is entirely determined by the quality of the learned features, and we can remove even the head of the network (the NIL algorithm). We conclude with a discussion of the rapid learning vs feature reuse question for meta-learning algorithms more broadly.},
+	language = {en},
+	urldate = {2025-06-08},
+	publisher = {arXiv},
+	author = {Raghu, Aniruddh and Raghu, Maithra and Bengio, Samy and Vinyals, Oriol},
+	month = feb,
+	year = {2020},
+	note = {arXiv:1909.09157 [cs]},
+	keywords = {Computer Science - Machine Learning, Statistics - Machine Learning},
+	file = {PDF:C\:\\Users\\lenovo\\Zotero\\storage\\9PXI4PJR\\Raghu 等 - 2020 - Rapid Learning or Feature Reuse Towards Understanding the Effectiveness of MAML.pdf:application/pdf},
+}
+
+@misc{nichol_first-order_2018,
+	title = {On {First}-{Order} {Meta}-{Learning} {Algorithms}},
+	url = {http://arxiv.org/abs/1803.02999},
+	doi = {10.48550/arXiv.1803.02999},
+	abstract = {This paper considers meta-learning problems, where there is a distribution of tasks, and we would like to obtain an agent that performs well (i.e., learns quickly) when presented with a previously unseen task sampled from this distribution. We analyze a family of algorithms for learning a parameter initialization that can be ﬁne-tuned quickly on a new task, using only ﬁrstorder derivatives for the meta-learning updates. This family includes and generalizes ﬁrst-order MAML, an approximation to MAML obtained by ignoring second-order derivatives. It also includes Reptile, a new algorithm that we introduce here, which works by repeatedly sampling a task, training on it, and moving the initialization towards the trained weights on that task. We expand on the results from Finn et al. showing that ﬁrst-order meta-learning algorithms perform well on some well-established benchmarks for few-shot classiﬁcation, and we provide theoretical analysis aimed at understanding why these algorithms work.},
+	language = {en},
+	urldate = {2025-06-08},
+	publisher = {arXiv},
+	author = {Nichol, Alex and Achiam, Joshua and Schulman, John},
+	month = oct,
+	year = {2018},
+	note = {arXiv:1803.02999 [cs]},
+	keywords = {Computer Science - Machine Learning},
+	file = {PDF:C\:\\Users\\lenovo\\Zotero\\storage\\5HTWYZVZ\\Nichol 等 - 2018 - On First-Order Meta-Learning Algorithms.pdf:application/pdf},
+}
+
+@article{li_meta-sgd_nodate,
+	title = {Meta-{SGD}: {Learning} to {Learn} {Quickly} for {Few}-{Shot} {Learning}},
+	abstract = {Few-shot learning is challenging for learning algorithms that learn each task in isolation and from scratch. In contrast, meta-learning learns from many related tasks a meta-learner that can learn a new task more accurately and faster with fewer examples, where the choice of meta-learners is crucial. In this paper, we develop Meta-SGD, an SGD-like, easily trainable meta-learner that can initialize and adapt any differentiable learner in just one step, on both supervised learning and reinforcement learning. Compared to the popular meta-learner LSTM, Meta-SGD is conceptually simpler, easier to implement, and can be learned more efﬁciently. Compared to the latest meta-learner MAML, Meta-SGD has a much higher capacity by learning to learn not just the learner initialization, but also the learner update direction and learning rate, all in a single meta-learning process. Meta-SGD shows highly competitive performance for few-shot learning on regression, classiﬁcation, and reinforcement learning.},
+	language = {en},
+	author = {Li, Zhenguo and Zhou, Fengwei and Chen, Fei and Li, Hang},
+	file = {PDF:C\:\\Users\\lenovo\\Zotero\\storage\\AG8PQYN2\\Li 等 - Meta-SGD Learning to Learn Quickly for Few-Shot Learning.pdf:application/pdf},
+}
+
+@article{snell_prototypical_nodate,
+	title = {Prototypical {Networks} for {Few}-shot {Learning}},
+	abstract = {We propose prototypical networks for the problem of few-shot classiﬁcation, where a classiﬁer must generalize to new classes not seen in the training set, given only a small number of examples of each new class. Prototypical networks learn a metric space in which classiﬁcation can be performed by computing distances to prototype representations of each class. Compared to recent approaches for few-shot learning, they reﬂect a simpler inductive bias that is beneﬁcial in this limited-data regime, and achieve excellent results. We provide an analysis showing that some simple design decisions can yield substantial improvements over recent approaches involving complicated architectural choices and meta-learning. We further extend prototypical networks to zero-shot learning and achieve state-of-theart results on the CU-Birds dataset.},
+	language = {en},
+	author = {Snell, Jake and Swersky, Kevin and Zemel, Richard S},
+	file = {PDF:C\:\\Users\\lenovo\\Zotero\\storage\\62XCHP83\\Snell 等 - Prototypical Networks for Few-shot Learning.pdf:application/pdf},
+}
+
+@article{vinyals_matching_nodate,
+	title = {Matching {Networks} for {One} {Shot} {Learning}},
+	abstract = {Learning from a few examples remains a key challenge in machine learning. Despite recent advances in important domains such as vision and language, the standard supervised deep learning paradigm does not offer a satisfactory solution for learning new concepts rapidly from little data. In this work, we employ ideas from metric learning based on deep neural features and from recent advances that augment neural networks with external memories. Our framework learns a network that maps a small labelled support set and an unlabelled example to its label, obviating the need for ﬁne-tuning to adapt to new class types. We then deﬁne one-shot learning problems on vision (using Omniglot, ImageNet) and language tasks. Our algorithm improves one-shot accuracy on ImageNet from 87.6\% to 93.2\% and from 88.0\% to 93.8\% on Omniglot compared to competing approaches. We also demonstrate the usefulness of the same model on language modeling by introducing a one-shot task on the Penn Treebank.},
+	language = {en},
+	author = {Vinyals, Oriol and Blundell, Charles and Lillicrap, Timothy and Kavukcuoglu, Koray and Wierstra, Daan},
+	file = {PDF:C\:\\Users\\lenovo\\Zotero\\storage\\5Q698U29\\Vinyals 等 - Matching Networks for One Shot Learning.pdf:application/pdf},
+}
+
+@article{ravi_optimization_2017,
+	title = {{OPTIMIZATION} {AS} {A} {MODEL} {FOR} {FEW}-{SHOT} {LEARNING}},
+	abstract = {Though deep neural networks have shown great success in the large data domain, they generally perform poorly on few-shot learning tasks, where a classiﬁer has to quickly generalize after seeing very few examples from each class. The general belief is that gradient-based optimization in high capacity classiﬁers requires many iterative steps over many examples to perform well. Here, we propose an LSTMbased meta-learner model to learn the exact optimization algorithm used to train another learner neural network classiﬁer in the few-shot regime. The parametrization of our model allows it to learn appropriate parameter updates speciﬁcally for the scenario where a set amount of updates will be made, while also learning a general initialization of the learner (classiﬁer) network that allows for quick convergence of training. We demonstrate that this meta-learning model is competitive with deep metric-learning techniques for few-shot learning.},
+	language = {en},
+	author = {Ravi, Sachin and Larochelle, Hugo},
+	year = {2017},
+	file = {PDF:C\:\\Users\\lenovo\\Zotero\\storage\\DIKJ9WRW\\Ravi和Larochelle - 2017 - OPTIMIZATION AS A MODEL FOR FEW-SHOT LEARNING.pdf:application/pdf},
+}
+
+@article{DBLP:journals/corr/GravesWD14,
+  author       = {Alex Graves and
+                  Greg Wayne and
+                  Ivo Danihelka},
+  title        = {Neural Turing Machines},
+  journal      = {CoRR},
+  volume       = {abs/1410.5401},
+  year         = {2014},
+  url          = {http://arxiv.org/abs/1410.5401},
+  eprinttype    = {arXiv},
+  eprint       = {1410.5401},
+  timestamp    = {Mon, 13 Aug 2018 16:46:28 +0200},
+  biburl       = {https://dblp.org/rec/journals/corr/GravesWD14.bib},
+  bibsource    = {dblp computer science bibliography, https://dblp.org}
+}
+
+@article{DBLP:journals/corr/abs-1711-06025,
+  author       = {Flood Sung and
+                  Yongxin Yang and
+                  Li Zhang and
+                  Tao Xiang and
+                  Philip H. S. Torr and
+                  Timothy M. Hospedales},
+  title        = {Learning to Compare: Relation Network for Few-Shot Learning},
+  journal      = {CoRR},
+  volume       = {abs/1711.06025},
+  year         = {2017},
+  url          = {http://arxiv.org/abs/1711.06025},
+  eprinttype    = {arXiv},
+  eprint       = {1711.06025},
+  timestamp    = {Wed, 10 Jan 2024 18:05:26 +0100},
+  biburl       = {https://dblp.org/rec/journals/corr/abs-1711-06025.bib},
+  bibsource    = {dblp computer science bibliography, https://dblp.org}
+}
+
+@article{DBLP:journals/corr/SantoroBBWL16,
+  author       = {Adam Santoro and
+                  Sergey Bartunov and
+                  Matthew M. Botvinick and
+                  Daan Wierstra and
+                  Timothy P. Lillicrap},
+  title        = {One-shot Learning with Memory-Augmented Neural Networks},
+  journal      = {CoRR},
+  volume       = {abs/1605.06065},
+  year         = {2016},
+  url          = {http://arxiv.org/abs/1605.06065},
+  eprinttype    = {arXiv},
+  eprint       = {1605.06065},
+  timestamp    = {Wed, 20 Apr 2022 09:58:19 +0200},
+  biburl       = {https://dblp.org/rec/journals/corr/SantoroBBWL16.bib},
+  bibsource    = {dblp computer science bibliography, https://dblp.org}
+}

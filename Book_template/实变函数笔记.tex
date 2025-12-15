@@ -1,0 +1,165 @@
+\documentclass[12pt, a4paper, oneside]{ctexart}
+\usepackage{amsmath, amsthm, amssymb, bm, color, framed, graphicx, hyperref, mathrsfs}
+\usepackage{tcolorbox}
+\tcbuselibrary{breakable}
+
+%修改页边距
+\usepackage{geometry}
+\geometry{left=2cm, right=2cm, top=1.5cm, bottom=1.5cm}
+
+
+\newenvironment{problem}[1]{%
+    \definecolor{myproblemcolor}{RGB}{241, 241, 255}% 浅紫色
+    \colorlet{shadecolor}{myproblemcolor}
+    \begin{shaded*}
+    \par\noindent\textbf{#1. }%
+}{%
+    \end{shaded*}\par
+}
+
+\newenvironment{remark}{%
+    \definecolor{myremarkcolor}{RGB}{255, 255, 204}% 浅黄色
+    \colorlet{shadecolor}{myremarkcolor}
+    \begin{shaded*}
+    \par\noindent\textbf{Remark. }%
+}{%
+    \end{shaded*}\par
+}
+
+\newenvironment{proof}{\par\noindent\textbf{Proof. }}{\par}
+\newenvironment{solution}{\par\noindent\textbf{Sol. }}{\par}
+\newenvironment{notation}[1]{%
+    \par\noindent\textbf{#1 的注记. }% 注记环境也直接使用传入的参数
+}{\par}
+
+% 使用tcolorbox定义定理环境
+\newtcolorbox{theorem}[1]{
+    title = Theorem: #1,
+    colback = green!5!white,
+    colframe = green!75!black,
+    fonttitle = \bfseries,
+    breakable
+}
+
+% 使用tcolorbox定义定义环境
+\newtcolorbox{definition}[1]{
+    title = Definition: #1,
+    colback = blue!5!white,
+    colframe = blue!75!black,
+    fonttitle = \bfseries,
+    breakable
+}
+
+% 使用tcolorbox定义推论环境
+\newtcolorbox{corollary}[1]{
+    title = Corollary: #1,
+    colback = red!5!white,
+    colframe = red!75!black,
+    fonttitle = \bfseries,
+    breakable
+}
+
+\newtcolorbox{lemma}[1]{
+    title = Lemma: #1,
+    colback = pink!5!white,
+    colframe = pink!75!black,
+    fonttitle = \bfseries,
+    breakable
+}
+
+\newtcolorbox{example}[1]{
+    title = Example: #1,
+    colback = purple!5!white,
+    colframe = purple!75!black,
+    fonttitle = \bfseries,
+    breakable
+}
+
+\begin{document}
+
+
+% \newgeometry 命令可以临时改变页边距，直到遇到 \restoregeometry
+\newgeometry{margin=0mm, hoffset=0mm, voffset=0mm, footskip=0mm, headsep=0mm, headheight=0mm}
+\thispagestyle{empty} % 移除页码、页眉、页脚
+
+\noindent 
+
+
+\definecolor{rulecolor}{RGB}{112, 30, 94}
+
+
+\begin{titlepage}
+    \centering
+    \noindent\includegraphics[width=\paperwidth]{GBC.png}
+    \textcolor{rulecolor}{\rule{\textwidth}{2cm}} % 青莲紫彩带
+    \vspace{5pt}
+    
+    \begin{center}
+        \fontsize{24pt}{24pt}\selectfont\textbf{Template}\par
+        \vspace{0.5cm}
+        \fontsize{16pt}{16pt}\selectfont\textbf{Notes and Exercises}\par
+    \end{center}
+    
+    \vspace{0.5cm} % 调整垂直间距
+    
+    \begin{center}
+        \large\textbf{Author: Eurekaimer}\\
+        \large\textbf{Department of Statistics and Data Science}\\
+        \large\textbf{\today}
+    \end{center}
+
+    \centering
+    \noindent\includegraphics[width=0.3\paperwidth]{南开.jpg}
+\end{titlepage}
+
+\restoregeometry
+
+\newpage
+\tableofcontents
+
+
+\newpage
+
+\section{集合与实数集}
+
+\subsection{背景介绍}
+
+\begin{example}
+    
+\end{example}
+
+\begin{theorem}{Example Theorem}
+This is an example of a theorem. You can write your theorem content here.
+\end{theorem}
+
+\begin{definition}{Example Definition}
+This is an example of a definition. You can write your definition content here.
+\end{definition}
+
+\begin{corollary}{Example Corollary}
+This is an example of a corollary. You can write your corollary content here.
+\end{corollary}
+
+\begin{remark}
+    
+\end{remark}
+
+\centerline{\textbf{\large{练习}}}
+\vspace{5pt}
+
+\begin{problem}{1}
+
+   
+\end{problem}
+
+\begin{proof}
+   
+
+\end{proof}
+
+
+
+
+
+
+\end{document}

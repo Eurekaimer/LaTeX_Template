@@ -1,0 +1,78 @@
+\begin{thebibliography}{10}
+
+\bibitem{antoniou_how_2019}
+Antreas Antoniou, Harrison Edwards, and Amos Storkey.
+\newblock How to train your {MAML}, March 2019.
+\newblock arXiv:1810.09502 [cs].
+
+\bibitem{finn_model-agnostic_nodate}
+Chelsea Finn, Pieter Abbeel, and Sergey Levine.
+\newblock Model-{Agnostic} {Meta}-{Learning} for {Fast} {Adaptation} of {Deep}
+  {Networks}.
+
+\bibitem{DBLP:journals/corr/GravesWD14}
+Alex Graves, Greg Wayne, and Ivo Danihelka.
+\newblock Neural turing machines.
+\newblock {\em CoRR}, abs/1410.5401, 2014.
+
+\bibitem{hospedales_meta-learning_2021}
+Timothy~M Hospedales, Antreas Antoniou, Paul Micaelli, and Amos~J. Storkey.
+\newblock Meta-{Learning} in {Neural} {Networks}: {A} {Survey}.
+\newblock {\em IEEE Transactions on Pattern Analysis and Machine Intelligence},
+  pages 1--1, 2021.
+
+\bibitem{li_meta-sgd_nodate}
+Zhenguo Li, Fengwei Zhou, Fei Chen, and Hang Li.
+\newblock Meta-{SGD}: {Learning} to {Learn} {Quickly} for {Few}-{Shot}
+  {Learning}.
+
+\bibitem{nichol_first-order_2018}
+Alex Nichol, Joshua Achiam, and John Schulman.
+\newblock On {First}-{Order} {Meta}-{Learning} {Algorithms}, October 2018.
+\newblock arXiv:1803.02999 [cs].
+
+\bibitem{raghu_rapid_2020}
+Aniruddh Raghu, Maithra Raghu, Samy Bengio, and Oriol Vinyals.
+\newblock Rapid {Learning} or {Feature} {Reuse}? {Towards} {Understanding} the
+  {Effectiveness} of {MAML}, February 2020.
+\newblock arXiv:1909.09157 [cs].
+
+\bibitem{ravi_optimization_2017}
+Sachin Ravi and Hugo Larochelle.
+\newblock {OPTIMIZATION} {AS} {A} {MODEL} {FOR} {FEW}-{SHOT} {LEARNING}.
+\newblock 2017.
+
+\bibitem{DBLP:journals/corr/SantoroBBWL16}
+Adam Santoro, Sergey Bartunov, Matthew~M. Botvinick, Daan Wierstra, and
+  Timothy~P. Lillicrap.
+\newblock One-shot learning with memory-augmented neural networks.
+\newblock {\em CoRR}, abs/1605.06065, 2016.
+
+\bibitem{snell_prototypical_nodate}
+Jake Snell, Kevin Swersky, and Richard~S Zemel.
+\newblock Prototypical {Networks} for {Few}-shot {Learning}.
+
+\bibitem{song_comprehensive_2023}
+Yisheng Song, Ting Wang, Puyu Cai, Subrota~K. Mondal, and Jyoti~Prakash Sahoo.
+\newblock A {Comprehensive} {Survey} of {Few}-shot {Learning}: {Evolution},
+  {Applications}, {Challenges}, and {Opportunities}.
+\newblock {\em ACM Computing Surveys}, 55(13s):1--40, December 2023.
+
+\bibitem{DBLP:journals/corr/abs-1711-06025}
+Flood Sung, Yongxin Yang, Li~Zhang, Tao Xiang, Philip H.~S. Torr, and
+  Timothy~M. Hospedales.
+\newblock Learning to compare: Relation network for few-shot learning.
+\newblock {\em CoRR}, abs/1711.06025, 2017.
+
+\bibitem{vinyals_matching_nodate}
+Oriol Vinyals, Charles Blundell, Timothy Lillicrap, Koray Kavukcuoglu, and Daan
+  Wierstra.
+\newblock Matching {Networks} for {One} {Shot} {Learning}.
+
+\bibitem{wang_generalizing_2021}
+Yaqing Wang, Quanming Yao, James~T. Kwok, and Lionel~M. Ni.
+\newblock Generalizing from a {Few} {Examples}: {A} {Survey} on {Few}-shot
+  {Learning}.
+\newblock {\em ACM Computing Surveys}, 53(3):1--34, May 2021.
+
+\end{thebibliography}
