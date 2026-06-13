@@ -1,0 +1,5 @@
+\beamer@sectionintoc {1}{开宗明义：什么是百合叙事}{3}{0}{1}
+\beamer@sectionintoc {2}{安达与岛村：递归与日常}{6}{0}{2}
+\beamer@sectionintoc {3}{终将成为你：告白之后的旅程}{11}{0}{3}
+\beamer@sectionintoc {4}{一周一次买下同班同学：契约的自我瓦解}{16}{0}{4}
+\beamer@sectionintoc {5}{比较与总结}{20}{0}{5}

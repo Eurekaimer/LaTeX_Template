@@ -1,0 +1,408 @@
+%!TeX program = xelatex
+% Author: Eurekaimer
+% Copyright note:
+% This template is released as a LaTeX template. The example passages are
+% original parody/commentary placeholders for layout testing. Work titles such
+% as Adachi and Shimamura, Bloom Into You, and A Classmate I Bought Once a Week
+% are mentioned only for thematic homage; rights to the original works belong
+% to their respective copyright holders.
+\documentclass[aspectratio=169,11pt]{ctexbeamer}
+\usetheme{Madrid}
+\usecolortheme{default}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{caption}[numbered]
+
+\usepackage{amsmath}
+\usepackage{hyperref}
+\usepackage{xcolor}
+
+\definecolor{nkuviolet}{RGB}{112,30,94}
+\definecolor{sakurapink}{RGB}{255,182,193}
+\setbeamercolor{structure}{fg=nkuviolet}
+\setbeamercolor{alerted text}{fg=sakurapink!70!red}
+
+\title[百合小说札记]{百合小说札记：\\靠近、告白与日常的三重奏}
+\subtitle{——从《安达与岛村》《终将成为你》《一周一次买下同班同学》看百合叙事的结构美学}
+\author{Eurekaimer}
+\institute[百合学研究中心]{百合学研究中心 \quad Nankai University}
+\date{\today}
+
+\begin{document}
+
+\begin{frame}
+  \titlepage
+\end{frame}
+
+\begin{frame}{目录}
+  \tableofcontents
+\end{frame}
+
+\AtBeginSection[]
+{
+  \begin{frame}{目录}
+    \tableofcontents[currentsection]
+  \end{frame}
+}
+
+\section{开宗明义：什么是百合叙事}
+
+\begin{frame}{百合叙事的核心命题}
+  \begin{alertblock}{本报告的核心论点}
+    好的百合小说并不讲述「两个人如何成为恋人」，\\
+    而是讲述「两个人如何在日常中\textbf{发现}自己早已不再是朋友」。
+  \end{alertblock}
+
+  \vspace{1em}
+
+  \begin{itemize}
+    \item 告白不是终点——告白的质量取决于告白\textbf{之前}积累了多少
+    \item 关系不靠事件推进——靠\textbf{同一件小事的重复与变形}
+    \item 三个基本动力：\textbf{关注}（我在看你）→ \textbf{承认}（我知道我在看你）→ \textbf{越界}（我不能不看你）
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{三种靠近方式的鸟瞰}
+  \begin{columns}
+    \column{0.33\textwidth}
+    \centering
+    \textbf{安达与岛村}\\[0.5em]
+    \small 靠近发生在漫长的日常里，情绪先于语言抵达。\\
+    一方递归式全情投入，\\
+    一方慢速式逐渐回应。
+
+    \column{0.33\textwidth}
+    \centering
+    \textbf{终将成为你}\\[0.5em]
+    \small 靠近依赖自我辨认，\\
+    告白不是终点，\\
+    而是理解的开始。\\
+    先有形式，后有内容。
+
+    \column{0.33\textwidth}
+    \centering
+    \textbf{一周一次买下同班同学}\\[0.5em]
+    \small 靠近被规则包裹，\\
+    暧昧在重复中积累重量。\\
+    用墙保护自己，\\
+    墙越坚固越想看看对面。
+  \end{columns}
+\end{frame}
+
+\section{安达与岛村：递归与日常}
+
+\begin{frame}{安达的注意力递归}
+  \begin{block}{现象描述}
+    安达的电话不是通信工具，而是单向递归装置。\\
+    输入是「岛村」，输出仍然是「岛村」——且输出中包含对自身的新引用。
+  \end{block}
+
+  \vspace{0.5em}
+
+  \begin{itemize}
+    \item 若岛村沉默 → 安达开始\textbf{补全}全部上下文
+    \item 若岛村叹气 → 安达获得一次\textbf{世界线崩塌体验}
+    \item 若岛村轻轻评价 → 系统返回\textbf{最终判定}（无论内容是什么）
+    \item 若岛村用了一个新贴图 → 安达对贴图的含义进行\textbf{文本细读级分析}
+  \end{itemize}
+
+  \vspace{0.5em}
+
+  \begin{center}
+    \small 「岛村用的兔子贴图和给别人用的一样吗？兔子是随便选的还是特意挑的？兔子……兔子代表什么？」\\
+    ——安达的兔子贴图分析，耗时约 40 分钟
+  \end{center}
+\end{frame}
+
+\begin{frame}{岛村之刃：情绪塌缩的经典案例}
+  \begin{exampleblock}{什么是「岛村之刃」}
+    安达在电话中向岛村倾诉的一段失控独白：110 次「岛村」，递归式的自我否定，情绪从质问降级为恳求、再降为生理崩溃。
+  \end{exampleblock}
+
+  \vspace{0.5em}
+
+  \textbf{岛村的回应只有一个句号：}
+
+  \vspace{0.3em}
+  \begin{center}
+    {\large\color{nkuviolet}「……好麻烦啊……」}
+  \end{center}
+  \vspace{0.3em}
+
+  \begin{itemize}
+    \item 在岛村的词典里：「麻烦」= 复杂、需要时间思考、不太好处理
+    \item 在安达的词典里：「麻烦」= 被讨厌、被放弃、被判定为不值得
+    \item 翻译误差 = 岛村之刃的全部杀伤力
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{安达螺旋的数学模型（示意）}
+  每条消息之后，安达的心理状态沿以下循环更新：
+
+  \[
+  M_0 \;\xrightarrow{\text{后悔}}\; R_1 \;\xrightarrow{\text{补救}}\; M_1 \;\xrightarrow{\text{新后悔}}\; R_2 \;\xrightarrow{\text{补救}}\; M_2 \;\xrightarrow{\text{更多后悔}}\; \cdots
+  \]
+
+  \vspace{0.5em}
+
+  \begin{itemize}
+    \item 每一条新消息 $M_k$ 都是为了修正前一条引起的印象
+    \item 每次修正又产生新的需要修正的问题
+    \item 结果：想发 1 条 → 发了 14 条 → 每一条都在后后悔
+  \end{itemize}
+
+  \vspace{0.5em}
+
+  \begin{block}{安达螺旋的收敛条件}
+    唯一已知的终止信号：岛村主动发来消息（不需要内容，只需要\textbf{「岛村先发了」}这个事实）。
+  \end{block}
+\end{frame}
+
+\begin{frame}{岛村的慢时钟——被低估的角色}
+  \begin{columns}
+    \column{0.50\textwidth}
+    \textbf{岛村不是不在乎。}\\[0.5em]
+    她的情感时钟比安达慢 1000 倍：
+    \begin{itemize}
+      \item 安达的更新频率：\textbf{秒级}
+      \item 岛村的更新频率：\textbf{周级}
+      \item 岛村不会在电话里表达自己，但她会在第二天出现
+      \item 「行动-语言比」极高——用出现代替说话，用陪伴代替告白
+    \end{itemize}
+
+    \column{0.50\textwidth}
+    \textbf{岛村的魅力在于：}
+
+    \begin{itemize}
+      \item 她让 「不麻烦」变成了最高评价——被她认为「不麻烦」的人不多
+      \item 她的笑分为很多种，安达只敢确认 3 种
+      \item 她不知道自己有多重要——这种不知情是她最吸引安达的地方
+      \item 她说「好麻烦」的同时，已经在想明天应该几点去找安达
+    \end{itemize}
+  \end{columns}
+\end{frame}
+
+\section{终将成为你：告白之后的旅程}
+
+\begin{frame}{终将成为你：一个逻辑倒置的故事}
+  \begin{exampleblock}{命题}
+    小糸侑并不是没有感情，而是在等待一种\textbf{能够被自己承认}的感情形式。七海灯子并不是勇敢告白，而是在寻找一个\textbf{不会对她产生期待}的接受者。
+  \end{exampleblock}
+
+  \vspace{0.5em}
+
+  \begin{center}
+    \textbf{叙事逻辑的倒置：}
+
+    普通恋爱：$P \land Q \;\Longrightarrow\; R$\\
+    （彼此喜欢 $\land$ 知道彼此喜欢 $\implies$ 在一起）
+
+    终将成为你：$R \;\Longrightarrow\; P \land Q$\\
+    （先在一起 $\implies$ 通过在一起\textbf{学会}喜欢与承认）
+  \end{center}
+\end{frame}
+
+\begin{frame}{侑的笔记本——情感的自我建构}
+  \begin{columns}
+    \column{0.50\textwidth}
+    \textbf{五月七日}\\
+    \small 灯子学姐在等我。我不讨厌这种感觉。但这是不是喜欢？我不知道和什么比较。
+
+    \vspace{0.3em}
+    \textbf{五月十四日}\\
+    \small 灯子和别人讲话的时候在笑。后来看到我，朝我挥手的动作有点笨。我觉得第二个笑比较好看。
+
+    \vspace{0.3em}
+    \textbf{五月二十一日}\\
+    \small 下雨。她把伞偏过来，右肩湿了。我假装没注意。回家后想了很久——比想上课内容还要久。
+
+    \column{0.50\textwidth}
+    \textbf{六月三日}\\
+    \small 她在学生会室睡着了。睫毛很长。呼吸很轻。我想：我可以一辈子坐在这里，看着她睡觉。
+
+    这个念头太清晰了。清晰到我不能再对自己撒谎。但我还是不敢给它一个名字——因为名字会改变一切。
+
+    \vspace{0.5em}
+    \begin{center}
+      \normalsize\textbf{承认时刻（Moment of Acknowledgment）}
+    \end{center}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{灯子的悖论与侑的谎言}
+  \begin{block}{灯子的悖论}
+    灯子想要「被喜欢」，但不想要「被期待」。她选择侑是因为侑说「我不懂喜欢」——她以为侑永远不会对她产生期待。但侑学会了喜欢。这正是故事的全部运动。
+  \end{block}
+
+  \vspace{0.5em}
+
+  \begin{alertblock}{侑的善意谎言}
+    「我不会喜欢上你，但我会一直陪你。」
+    \begin{itemize}
+      \item 第 1 次说：事实陈述（真的不喜欢）
+      \item 第 3 次说：承诺（不确定，但确定会陪伴）
+      \item 第 5 次说：谎言（已经喜欢了，但说出来会吓跑她）
+      \item 第 7 次说：保护壳——两人都知道前半句是假的，但壳不能由侑打破
+    \end{itemize}
+  \end{alertblock}
+\end{frame}
+
+\begin{frame}{学生会走廊定理}
+  \begin{exampleblock}{走廊定理}
+    长时间共同工作的物理空间会产生情感依赖。\\
+    设 $T$ = 共同工作时间，$D$ = 两人之间的距离，则情感强度 $I \propto T/D$。
+  \end{exampleblock}
+
+  \vspace{0.5em}
+
+  \textbf{观测数据：}
+  \begin{itemize}
+    \item 侑和灯子的绝大多数关系转折发生在\textbf{学生会室}，而非告白场景
+    \item 「走廊距离」：近到可以被误解为亲密，远到当事人可以否认特殊含义
+    \item 距离从「走廊距离」缩小到「邻座距离」，每一次缩小都是一个叙事节点
+  \end{itemize}
+
+  \vspace{0.5em}
+
+  \begin{center}
+    \small 文化祭前一周的傍晚，学生会室只剩两人。\\
+    她在改节目单，她在等——不是等某件事，就是等。然后就那样一直等到天黑。
+  \end{center}
+\end{frame}
+
+\section{一周一次买下同班同学：契约的自我瓦解}
+
+\begin{frame}{仙台悖论：用规则保护自己，用例外出轨}
+  \begin{columns}
+    \column{0.50\textwidth}
+    \textbf{三条规则（距离防火墙）}
+    \begin{enumerate}
+      \item 每周一次——防止日常化
+      \item 五千日元——引入交易性质
+      \item 一个命令——限制交互范围
+    \end{enumerate}
+
+    \vspace{0.5em}
+    \textbf{契约强度} $K = f \cdot p \cdot q$\\
+    初始 $K = 5000$，最终 $K \to 0$。
+
+    \column{0.50\textwidth}
+    \textbf{五个阶段的例外累积}
+    \begin{enumerate}
+      \item 时间例外：「我只是路过」
+      \item 内容软化：「陪我去书店」
+      \item 价格消失：「下次一起算」
+      \item 理由消失：不再需要理由
+      \item 名字出现：「我们」
+    \end{enumerate}
+
+    \vspace{0.5em}
+    \textbf{规则越清晰 → 例外越显眼}\\
+    \textbf{例外越被记住 → 规则越快失效}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{「下次一起算」——博弈论视角}
+  \begin{block}{为什么一句话改变了整个博弈}
+    在原有契约中，每次互动是独立的单次博弈——银货两清，互不亏欠。
+
+    「下次一起算」创建了\textbf{跨期链接}（Intertemporal Link）：
+  \end{block}
+
+  \vspace{0.5em}
+
+  \begin{itemize}
+    \item 这次的钱和下一次见面被绑定在一起
+    \item 下一次见面不再需要新的\textbf{理由}（理由已绑定在未清账目中）
+    \item 两人都预期了未来互动——预期本身改变了当前互动的\textbf{心理意义}
+    \item 把一次性博弈 → 重复博弈 → 重复博弈\textbf{天然产生合作与信任}
+  \end{itemize}
+
+  \vspace{0.5em}
+
+  \begin{center}
+    \small \textbf{说者无心，听者也未必有心——但效果是确凿的。}\\
+    \small 百合学称此类话语为「无心插柳语句」（Inadvertent Willow-Planting Utterance）。
+  \end{center}
+\end{frame}
+
+\begin{frame}{宫城的后台线程——一个微型同人场景}
+  \begin{exampleblock}{超市片段（原创）}
+    宫城发现自己在超市里站了五分钟，盯着货架上的两种布丁。\\
+    她不是不知道自己想买什么——她是在想\textbf{仙台会不会吃}。
+
+    焦糖味和芒果味。两盒都买。对自己说：这是实验。\\
+    周五仙台来的时候，宫城把布丁放在桌上。没有解释。不是命令的一部分。
+
+    仙台拿起焦糖味的，吃了一口：「好吃。」
+
+    宫城在心里给焦糖味打了勾。然后她意识到自己在\textbf{给布丁打勾}——这个行为比布丁的口味更值得分析。她在记录仙台的偏好。在一个不该有感情的关系里，建了一个关于对方的数据库。
+  \end{exampleblock}
+\end{frame}
+
+\section{比较与总结}
+
+\begin{frame}{三条流水线，一个核心}
+  \begin{center}
+    \textbf{关注采集 → 承认过滤 → 越界解读}
+
+    \vspace{1em}
+    \begin{tabular}{p{3.5cm}|p{3.5cm}|p{3.5cm}|p{3.5cm}}
+      & \textbf{安达} & \textbf{侑} & \textbf{仙台/宫城} \\
+      \hline
+      关注 & 探照灯式 & 观察式 & 隐蔽式 \\
+      承认 & 需要对方承认 & 需要自我承认 & 需要命名关系 \\
+      越界 & 电话爆发 & 舞台告白 & 规则无声失效 \\
+    \end{tabular}
+  \end{center}
+
+  \vspace{1em}
+
+  \begin{center}
+    \small 三种模式不是竞争——是互补。\\
+    同一位读者在不同人生阶段，会被不同的模式击中。
+  \end{center}
+\end{frame}
+
+\begin{frame}{百合美学的四条金律}
+  \begin{enumerate}
+    \item \textbf{日常的放大}\\
+    高潮不发生在特殊事件中，而发生在日常场景被赋予新意义的那一刻。
+    \vspace{0.3em}
+
+    \item \textbf{语言的不足}\\
+    安达说太多，岛村说太少，侑说了谎，灯子说了空话，宫城和仙台用规则代替语言。言语的失败不是缺陷——是材料。
+    \vspace{0.3em}
+
+    \item \textbf{时间的重量}\\
+    每周五的等待，每天放学后的学生会室——重复不是无聊，是情感在时间中生长的方式。
+    \vspace{0.3em}
+
+    \item \textbf{沉默的编码}\\
+    沉默可以是犹豫、克制、等待、承认。不同类型有不同的叙事功能。读者需要学会阅读沉默。
+  \end{enumerate}
+\end{frame}
+
+\begin{frame}{结论：什么叫「好麻烦」}
+  \begin{alertblock}{最后一张幻灯片的最后几句话}
+    「好麻烦啊」——岛村说这句话的时候，已经在想明天几点去找安达。
+
+    「我不会喜欢上你」——侑说这句话的时候，已经喜欢上了。
+
+    「下次一起算」——宫城说这句话的时候，已经把自己绑进了一个「我们」。
+
+    \vspace{0.5em}
+    百合叙事教会我们的事情是：\\
+    \textbf{最重要的那句话，往往不是被说出来的那一句。}
+  \end{alertblock}
+
+  \vspace{0.5em}
+
+  \begin{center}
+    \small 本模板保留标题页、分节目录、分栏、公式、列表和全部内容块示例。
+
+    \vspace{0.3em}
+    谢谢。祝你的百合学课程永远不需要写「拜拜」。
+  \end{center}
+\end{frame}
+
+\end{document}
